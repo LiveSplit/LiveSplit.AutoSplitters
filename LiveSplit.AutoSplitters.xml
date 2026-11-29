@@ -30645,4 +30645,15 @@
         <Description>Auto Start, Split, Reset and Load Removal on PCSX2 (NTSC-U). IL timing by default. (by mostdak1ng)</Description>
         <Website>https://github.com/mostdak1ng/The-Warriors-Autosplitter</Website>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>OKUREK</Game>
+        </Games>
+        <URLs>
+            <URL>https://github.com/WafuRuns/ASLScripts/releases/latest/download/okurek_autosplitter.wasm</URL>
+        </URLs>
+        <Type>Script</Type>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Autosplitting, load removal (by Wafu)</Description>
+    </AutoSplitter>
 </AutoSplitters>
