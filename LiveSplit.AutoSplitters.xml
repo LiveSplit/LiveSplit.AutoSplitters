@@ -2,6 +2,17 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>Takeover 2</Game>
+        </Games>
+        <URLs>
+            <URL>https://www.speedrun.com/static/resource/lhplt.asl?v=8a2eb5a</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Arcade auto start, 21 stage splits, and optional reset on quit (real time)</Description>
+        <Website>https://www.speedrun.com/Takeover_2/guides/ge1m2</Website>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Escape from Playtime</Game>
         </Games>
         <URLs>
