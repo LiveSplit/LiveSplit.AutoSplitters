@@ -2,6 +2,17 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>Takeover 2</Game>
+        </Games>
+        <URLs>
+            <URL>https://gist.githubusercontent.com/jermain30/4a6f4ec193a90b396732a7a6bf7bfbfa/raw/190f62483058fe1d2121e305101607c179338067/Takeover2.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Arcade auto start, 21 stage splits, and optional reset on quit (real time)</Description>
+        <Website>https://www.speedrun.com/Takeover_2/guides/ge1m2</Website>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Escape from Playtime</Game>
         </Games>
         <URLs>
