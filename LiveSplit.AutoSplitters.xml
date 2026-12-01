@@ -30657,4 +30657,16 @@
         <ScriptType>AutoSplittingRuntime</ScriptType>
         <Description>Autosplitting, load removal (by Wafu)</Description>
     </AutoSplitter>
+  <AutoSplitter>
+    <Games>
+      <Game>Call of Duty: Black Ops III Zombies</Game>
+    </Games>
+    <URLs>
+      <URL>https://github.com/Ciphny/BO3-Round-Splits/releases/latest/download/LiveSplit.BO3Rounds.dll</URL>
+    </URLs>
+    <Type>Component</Type>
+    <Description>Start, Split, Reset &amp; Pause (by Ciphny)</Description>
+    <Website>https://github.com/Ciphny/BO3-Round-Splits</Website>
+    <ShowInLayoutEditor />
+  </AutoSplitter>
 </AutoSplitters>
