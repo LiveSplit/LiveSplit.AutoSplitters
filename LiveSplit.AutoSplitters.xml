@@ -30680,4 +30680,16 @@
     <Website>https://github.com/Ciphny/BO3-Round-Splits</Website>
     <ShowInLayoutEditor />
   </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>MONOMOON</Game>
+        </Games>
+        <URLs>
+            <URL>https://github.com/unknown25001/LiveSplit.MONOMOON/releases/latest/download/monomoon_autosplit.wasm</URL>
+        </URLs>
+        <Type>Script</Type>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Auto start, auto reset, IGT sync, and configurable splits for MONOMOON.</Description>
+        <Website>https://github.com/unknown25001/LiveSplit.MONOMOON</Website>
+    </AutoSplitter>
 </AutoSplitters>
