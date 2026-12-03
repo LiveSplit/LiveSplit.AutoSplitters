@@ -30692,4 +30692,15 @@
         <Description>Auto start, auto reset, IGT sync, and configurable splits for MONOMOON.</Description>
         <Website>https://github.com/unknown25001/LiveSplit.MONOMOON</Website>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>The Incredibles: Rise of the Underminer</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/pcamposu/ROTU-Autosplitter/main/ROTU.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Auto start, split and reset for the PC version. Created by pcamposu</Description>
+        <Website>https://github.com/pcamposu/ROTU-Autosplitter</Website>
+    </AutoSplitter>
 </AutoSplitters>
