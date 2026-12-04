@@ -12927,7 +12927,7 @@
         <Website>https://github.com/SavageOranges/PathOfExile2_AutoSplitterForLiveSplit/blob/main/README.md</Website>
         <AutoSplittingRuntime>
             <URL>https://raw.githubusercontent.com/ransagy/PathOfExile2_AutoSplitterForLiveSplit/main/wasm/poe2_autosplitter.wasm</URL>
-            <Description>Autosplitting is available. (Component by JakeDev/SavageOranges; WASM port by ransagy aka chaosblade)</Description>
+            <Description>Autosplitting and Load Time Removal, WASM Port by ransagy/chaosblade</Description>
             <Website>https://github.com/ransagy/PathOfExile2_AutoSplitterForLiveSplit/blob/main/wasm/README.md</Website>
         </AutoSplittingRuntime>
     </AutoSplitter>
