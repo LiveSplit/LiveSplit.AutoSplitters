@@ -8630,6 +8630,17 @@
     </AutoSplitter>
     <AutoSplitter>
         <Games>
+            <Game>Thief: The Dark Project Remastered</Game>
+        </Games>
+        <URLs>
+            <URL>https://codeberg.org/Jayrude/tdpr-splitter-wasm/releases/download/v0.1.0/tdpr_splitter.wasm</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Automatic splitting and load removal. (by Jayrude)</Description>
+        <Website>https://discord.gg/szrsPQ3</Website>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Thief: Gold</Game>
             <Game>Thief: The Dark Project</Game>
         </Games>
