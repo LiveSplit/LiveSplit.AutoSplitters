@@ -2,6 +2,17 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>Family Guy Video Game&excl;</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/streetbackguy/Autosplitter-Projects/refs/heads/main/Family%20Guy%3A%20Video%20Game/LiveSplit.FamilyGuyVideoGame.asl</URL>
+            <URL>https://github.com/Jujstme/emu-help-v3/raw/10088d25496b3aa74023d89dda0a5c5193f2ebb1/lib/Livesplit/emu-help-v3</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>AutoSplitting and Autostart by Streetbackguy and ToxicPinHead.</Description>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Takeover 2</Game>
         </Games>
         <URLs>
