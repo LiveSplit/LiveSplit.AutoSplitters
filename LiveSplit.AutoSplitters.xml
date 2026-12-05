@@ -17868,10 +17868,10 @@
             <Game>Star Wars Jedi: Survivor</Game>
         </Games>
         <URLs>
-            <URL>https://raw.githubusercontent.com/jonetiz/JediSurvivor-Autosplitter/main/jedi_survivor.asl</URL>
+            <URL>https://raw.githubusercontent.com/parqer/swjs-splitter-releases/main/swjs-autosplitter.asl</URL>
         </URLs>
         <Type>Script</Type>
-        <Description>Load removal is available by Xero</Description>
+        <Description>Autostart and Autosplit (read-only). By parqer</Description>
     </AutoSplitter>
     <AutoSplitter>
         <Games>
