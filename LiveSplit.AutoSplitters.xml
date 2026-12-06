@@ -30726,4 +30726,16 @@
         <Description>Auto start, split and reset for the PC version. Created by pcamposu</Description>
         <Website>https://github.com/pcamposu/ROTU-Autosplitter</Website>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>Inari</Game>
+        </Games>
+        <URLs>
+            <URL>https://github.com/asd9176506911298/InariAutoSplitter/releases/download/latest/Inari.wasm</URL>
+        </URLs>
+        <Type>Script</Type>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Auto Start, Split Load Removal(by Yuki.kaco)</Description>
+        <Website>https://github.com/asd9176506911298/InariAutoSplitter</Website>
+    </AutoSplitter>
 </AutoSplitters>
