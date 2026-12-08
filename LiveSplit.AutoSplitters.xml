@@ -30738,4 +30738,15 @@
         <Description>Auto Start, Split Load Removal(by Yuki.kaco)</Description>
         <Website>https://github.com/asd9176506911298/InariAutoSplitter</Website>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>Backrooms: No Way Out</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/XIIGhub/bnwo-autosplitter/main/BackroomsNoWayOut.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Autostart and Autosplit by XII</Description>
+        <Website>https://github.com/XIIGhub/bnwo-autosplitter</Website>
+    </AutoSplitter>
 </AutoSplitters>
