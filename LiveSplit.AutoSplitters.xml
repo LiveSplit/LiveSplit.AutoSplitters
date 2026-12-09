@@ -30749,4 +30749,14 @@
         <Description>Autostart and Autosplit by XII</Description>
         <Website>https://github.com/XIIGhub/bnwo-autosplitter</Website>
     </AutoSplitter>
+    <Autospliter>
+        <Games>
+            <Game>Teenage Mutant Ninja Turtles: Shredder's Revenge</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/LiamTrader43/Shredders-Revenge-Splitter/refs/heads/main/TMNT.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Autostart and Autosplit by LiamTrader</Description>
+        <Website>https://github.com/LiamTrader43/Shredders-Revenge-Splitter</Website>
 </AutoSplitters>
