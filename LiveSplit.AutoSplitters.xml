@@ -2,6 +2,16 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>The Forest's End</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/loukap666/The-Forest-s-End-autosplitter/main/TheForestsEnd.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>auto start, load remover, auto reset and auto split (5 times, but should be 6, ending doesn't split)</Description>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Family Guy Video Game!</Game>
         </Games>
         <URLs>
