@@ -2,6 +2,16 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>MiSide</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/CannedRedTuna/MiSideAutosplitter/refs/heads/main/MiSide.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Auto Start, Split and load removal.</Description>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>The Forest's End</Game>
         </Games>
         <URLs>
