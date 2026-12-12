@@ -16,10 +16,12 @@
             <Game>The Forest's End</Game>
         </Games>
         <URLs>
-            <URL>https://raw.githubusercontent.com/loukap666/The-Forest-s-End-autosplitter/main/TheForestsEnd.asl</URL>
+            <URL>https://github.com/asd9176506911298/The-Forests-End-AutoSplitter/releases/download/latest/TheForestsEnd.wasm</URL>
         </URLs>
         <Type>Script</Type>
-        <Description>auto start, load remover, auto reset and auto split</Description>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Auto Start, Split, Reset, Load Remover (by loukap666, Yuki.kaco)</Description>
+        <Website>https://github.com/asd9176506911298/The-Forests-End-AutoSplitter</Website>
     </AutoSplitter>
     <AutoSplitter>
         <Games>
