@@ -2,6 +2,16 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>Milki Delivery</Game>
+        </Games>
+        <URLs>
+            <URL>https://gist.githubusercontent.com/MSWS/b114820cf5628ad4f22d57a0f2bf3bc2/raw/a036256834aa220c597d618c271ca1eecefa89ae/MilkiDelivery.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Auto Start, Split and load removal.</Description>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>MiSide</Game>
         </Games>
         <URLs>
