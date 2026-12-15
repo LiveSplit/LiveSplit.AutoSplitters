@@ -2,6 +2,16 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>Queen's Domain</Game>
+        </Games>
+        <URLs>
+            <URL>https://github.com/NathanBodet/QueensDomainAutosplitter/releases/download/latest/QDAutosplitter.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Auto Start, Split and load removal (by Evandar)</Description>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Milki Delivery</Game>
         </Games>
         <URLs>
