@@ -17282,11 +17282,11 @@
             <Game>Re-Volt</Game>
         </Games>
         <URLs>
-            <URL>https://raw.githubusercontent.com/DVark09/ReVoltAutoSplitter/master/Files/rvgl.asl</URL>
+            <URL>https://raw.githubusercontent.com/Prawnfoot05/ReVoltAutoSplitter/master/Files/rvgl.asl</URL>
         </URLs>
         <Type>Script</Type>
         <Description>Auto splitting, reset and load removal for every category. (Made by DVark09)</Description>
-        <Website>https://github.com/DVark09/ReVoltAutoSplitter</Website>
+        <Website>https://github.com/Prawnfoot05/ReVoltAutoSplitter</Website>
     </AutoSplitter>
     <AutoSplitter>
         <Games>
@@ -20127,11 +20127,11 @@
             <Game>Re-Volt: Custom Levels</Game>
         </Games>
         <URLs>
-            <URL>https://raw.githubusercontent.com/DVark09/ReVoltAutoSplitter/master/Files/rvgl_custom.asl</URL>
+            <URL>https://raw.githubusercontent.com/Prawnfoot05/ReVoltAutoSplitter/master/Files/rvgl_custom.asl</URL>
         </URLs>
         <Type>Script</Type>
         <Description>Auto splitting, reset and load removal for every category. (Made by DVark09)</Description>
-        <Website>https://github.com/DVark09/ReVoltAutoSplitter</Website>
+        <Website>https://github.com/Prawnfoot05/ReVoltAutoSplitter</Website>
     </AutoSplitter>
     <AutoSplitter>
         <Games>
