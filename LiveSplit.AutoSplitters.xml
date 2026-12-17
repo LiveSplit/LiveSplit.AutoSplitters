@@ -952,6 +952,16 @@
         <Description>AutoSplit, autostart, autoreset and Load Removal by Streetbackguy</Description>
     </AutoSplitter>
     <AutoSplitter>
+    <Games>
+        <Game>Fatal Frame 4</Game>
+    </Games>
+    <URLs>
+        <URL>https://raw.githubusercontent.com/matheuspereira122/fatal-frame-4-autosplit/main/FatalFrame4.asl</URL>
+    </URLs>
+    <Type>Script</Type>
+    <Description>Auto Splitter for Fatal Frame 4 (By Mordrugo)</Description>
+</AutoSplitter>
+    <AutoSplitter>
         <Games>
             <Game>Super Meat Boy 3D</Game>
         </Games>
