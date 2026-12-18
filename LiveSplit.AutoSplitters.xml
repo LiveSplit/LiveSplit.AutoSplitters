@@ -30813,4 +30813,14 @@
         <Description>Autostart and Autosplit by LiamTrader</Description>
         <Website>https://github.com/LiamTrader43/Shredders-Revenge-Splitter</Website>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>Final Fantasy Resonance</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/desa35/Loadremover/refs/heads/main/Final%20Fantasy%20Resonance/FFRLRT.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Loadremover by desa</Description>
+    </AutoSplitter>
 </AutoSplitters>
