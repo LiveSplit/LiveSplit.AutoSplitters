@@ -21094,7 +21094,6 @@
         </Games>
         <URLs>
             <URL>https://raw.githubusercontent.com/GMPranav/ASLs/main/cell.asl</URL>
-            <URL>https://github.com/ero-qt/asl-help/raw/76750096863b03e7ebfdf748aef6d5d9464176a4/lib/asl-help</URL>
         </URLs>
         <Type>Script</Type>
         <Description>Autosplitter for the PC version (by GMP)</Description>
@@ -21107,10 +21106,21 @@
         </Games>
         <URLs>
             <URL>https://raw.githubusercontent.com/GMPranav/ASLs/main/game_inside_a_game.asl</URL>
-            <URL>https://github.com/ero-qt/asl-help/raw/76750096863b03e7ebfdf748aef6d5d9464176a4/lib/asl-help</URL>
         </URLs>
         <Type>Script</Type>
         <Description>Autosplitter for the PC version (by GMP)</Description>
+        <Website>https://github.com/GMPranav/ASLs/blob/main/README.md</Website>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>Well Dweller</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/GMPranav/ASLs/main/Well_Dweller.asl</URL>
+            <URL>https://raw.githubusercontent.com/GMPranav/ASLs/main/Settings/Well_Dweller_Settings.xml</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Autosplitter for the PC version (by GMP and 7eraser7)</Description>
         <Website>https://github.com/GMPranav/ASLs/blob/main/README.md</Website>
     </AutoSplitter>
     <AutoSplitter>
