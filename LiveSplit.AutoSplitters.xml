@@ -2,6 +2,28 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>Dragon Quest Monsters: The Withered World</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/streetbackguy/Autosplitter-Projects/refs/heads/main/Dr%20Seuss%3A%20How%20The%20Grinch%20Stole%20Christmas/LiveSplit.HowTheGrinchStoleChristmas.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Load Removal by Streetbackguy</Description>
+        <URL>https://github.com/ru-mii/uhara/raw/refs/heads/main/bin/uhara10</URL>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>Dr. Seuss: How The Grinch Stole Christmas</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/streetbackguy/Autosplitter-Projects/refs/heads/main/Dr%20Seuss%3A%20How%20The%20Grinch%20Stole%20Christmas/LiveSplit.HowTheGrinchStoleChristmas.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Autostart, autosplit, reset and load removal by Streetbackguy</Description>
+        <URL>https://github.com/streetbackguy/emu-help-v3/raw/refs/heads/main/lib/Livesplit/emu-help-v3</URL>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Queen's Domain</Game>
         </Games>
         <URLs>
@@ -946,6 +968,17 @@
         </Games>
         <URLs>
             <URL>https://raw.githubusercontent.com/streetbackguy/Autosplitter-Projects/refs/heads/main/The%20Grinch/LiveSplit.TheGrinchPS1.asl</URL>
+            <URL>https://github.com/Jujstme/emu-help-v3/raw/dc66ce576d8100c964bd37d170166e11135d91ca/lib/Livesplit/emu-help-v3</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>AutoSplit, autostart, autoreset and Load Removal by Streetbackguy</Description>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>The Grinch (GBC)</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/streetbackguy/Autosplitter-Projects/refs/heads/main/The%20Grinch/LiveSplit.TheGrinchGBC.asl</URL>
             <URL>https://github.com/Jujstme/emu-help-v3/raw/dc66ce576d8100c964bd37d170166e11135d91ca/lib/Livesplit/emu-help-v3</URL>
         </URLs>
         <Type>Script</Type>
