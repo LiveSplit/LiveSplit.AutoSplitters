@@ -30866,4 +30866,16 @@
         <Type>Script</Type>
         <Description>Loadremover by desa</Description>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>The Amazing Digital Circus: Tribute Game</Game>
+        </Games>
+        <URLs>
+            <URL>https://github.com/asd9176506911298/The-Amazing-Digital-Circus-Tribute-Game-AutoSplitter/releases/download/latest/The_Amazing_Digital_Circus_Tribute_Game.wasm</URL>
+        </URLs>
+        <Type>Script</Type>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Auto Start, Split, Reset (by Yuki.kaco)</Description>
+        <Website>https://github.com/asd9176506911298/The-Amazing-Digital-Circus-Tribute-Game-AutoSplitter</Website>
+    </AutoSplitter>
 </AutoSplitters>
