@@ -29291,12 +29291,12 @@
             <Game>Escape Simulator</Game>
         </Games>
         <URLs>
-            <URL>https://codeberg.org/Undalevein/EscapeSimulatorAutosplitter/raw/branch/main/EscapeSimulator.asl</URL>
-            <URL>https://github.com/ero-qt/asl-help/raw/da804c285f35bd7ff8f532c94da99e69d9cb7eff/lib/asl-help</URL>
-            <URL>https://github.com/ru-mii/uhara/raw/refs/heads/main/bin/uhara6</URL>
+            <URL>https://github.com/VisionElf/EscapeSimulator-WASM/releases/latest/download/EscapeSimulator.wasm</URL>
         </URLs>
         <Type>Script</Type>
-        <Description>Autostart, Autosplit, and load removal available. (By Undalevein)</Description>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Auto start, room and pack splits, resets, load removal. Token splits need a plugin. (by VisionElf)</Description>
+        <Website>https://github.com/VisionElf/EscapeSimulator-WASM#readme</Website>
     </AutoSplitter>
     <AutoSplitter>
         <Games>
