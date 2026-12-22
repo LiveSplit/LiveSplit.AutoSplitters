@@ -26556,6 +26556,7 @@
         </Games>
         <URLs>
             <URL>https://raw.githubusercontent.com/TpRedNinja/Assassins-Creed-Autosplitters-and-loadremovers/refs/heads/main/AC1.asl</URL>
+            <URL>https://raw.githubusercontent.com/TpRedNinja/Assassins-Creed-Autosplitters-and-loadremovers/refs/heads/main/AC1Missions.json</URL>
         </URLs>
         <Type>Script</Type>
         <Description>AutoSplitter for Assassins Creed 1 (by TpRedNinja)</Description>
