@@ -6365,6 +6365,18 @@
         <Website>https://github.com/mitchell-merry/autosplitters/blob/main/Escape%20Academy/escapeacademy.asl</Website>
     </AutoSplitter>
     <AutoSplitter>
+    	<Games>
+    		<Game>Escape Academy 2: Back 2 School</Game>
+    	</Games>
+    	<URLs>
+    		<URL>https://raw.githubusercontent.com/perigonn/EA2-B2S-Autosplitter/refs/heads/main/EscapeAcademy2Back2School.asl</URL>
+    		<URL>https://github.com/ru-mii/uhara/raw/refs/heads/main/bin/uhara10</URL>
+    	</URLs>
+    	<Type>Script</Type>
+    	<Description>Auto start, split, and load removal (by Perigon, Amykiro, and Austamate)</Description>
+        <Website>https://github.com/perigonn/EA2-B2S-Autosplitter/blob/main/EscapeAcademy2Back2School.asl</Website>
+    </AutoSplitter>
+    <AutoSplitter>
         <Games>
             <Game>Nocturne</Game>
         </Games>
