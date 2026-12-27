@@ -30714,6 +30714,16 @@
     </AutoSplitter>
     <AutoSplitter>
         <Games>
+            <Game>Ao Oni</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/asd9176506911298/LiveSplit-ASL/refs/heads/main/aooni623.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Auto Start, Split Reset(by Yuki.kaco)</Description>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Ao Oni 2024</Game>
         </Games>
         <URLs>
