@@ -17881,10 +17881,10 @@
             <Game>Ninja Gaiden Sigma</Game>
         </Games>
         <URLs>
-            <URL>https://raw.githubusercontent.com/RazRaz94/autosplitters/main/NinjaGaidenSigmaAutoSplitterLRT_By%20Mysterion_06_.asl</URL>
+            <URL>https://raw.githubusercontent.com/MattPonton/autosplitters/main/NinjaGaidenSigmaAutoSplitterLRT.asl</URL>
         </URLs>
         <Type>Script</Type>
-        <Description>Autosplitting and load removal is available. (by Mysterion352 and LonerHero)</Description>
+        <Description>Autosplitting and load removal is available. (by Mysterion352, LonerHero, and PontonFSD)</Description>
         <Website>https://www.speedrun.com/ninja_gaiden_sigma</Website>
     </AutoSplitter>
     <AutoSplitter>
@@ -17947,7 +17947,7 @@
             <Game>Samurai Jack: Battle Through Time</Game>
         </Games>
         <URLs>
-            <URL>https://raw.githubusercontent.com/MattPonton/SJGame/main/SJGame-Kamon.asl</URL>
+            <URL>https://raw.githubusercontent.com/MattPonton/autosplitters/main/SJGame-Kamon.asl</URL>
         </URLs>
         <Type>Script</Type>
         <Description>Autosplitter by Mysterion352 and PontonFSD</Description>
