@@ -30922,4 +30922,16 @@
         <Type>Script</Type>
         <Description>Autosplitting and Load Removal is available. (By Siedemnastek)</Description>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>Vision Soft Reset</Game>
+        </Games>
+        <URLs>
+            <URL>https://github.com/asd9176506911298/VisionSoftReset-AutoSplitter/releases/download/latest/VisionSoftReset.wasm</URL>
+        </URLs>
+        <Type>Script</Type>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Auto Start, Split, Reset (by Yuki.kaco)</Description>
+        <Website>https://github.com/asd9176506911298/VisionSoftReset-AutoSplitter</Website>
+    </AutoSplitter>
 </AutoSplitters>
