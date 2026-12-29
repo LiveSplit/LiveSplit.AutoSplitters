@@ -30934,4 +30934,16 @@
         <Description>Auto Start, Split, Reset (by Yuki.kaco)</Description>
         <Website>https://github.com/asd9176506911298/VisionSoftReset-AutoSplitter</Website>
     </AutoSplitter>
+    <AutoSplitter>
+        <Games>
+            <Game>10 Million Pixels</Game>
+        </Games>
+        <URLs>
+            <URL>https://github.com/asd9176506911298/10MilllionPixels-AutoSplitter/releases/download/latest/10MilllionPixels.wasm</URL>
+        </URLs>
+        <Type>Script</Type>
+        <ScriptType>AutoSplittingRuntime</ScriptType>
+        <Description>Auto Start, Split (by Yuki.kaco)</Description>
+        <Website>https://github.com/asd9176506911298/10MilllionPixels-AutoSplitter</Website>
+    </AutoSplitter>
 </AutoSplitters>
