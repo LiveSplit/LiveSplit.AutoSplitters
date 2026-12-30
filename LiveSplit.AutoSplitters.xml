@@ -6164,11 +6164,10 @@
             <Game>Unrailed!</Game>
         </Games>
         <URLs>
-            <URL>https://raw.githubusercontent.com/aeihu/AutoSplittersForSomeGames/main/Unrailed.asl</URL>
+            <URL>https://raw.githubusercontent.com/asd9176506911298/LiveSplit-ASL/refs/heads/main/Unrailed.asl</URL>
         </URLs>
         <Type>Script</Type>
-        <Description>Autosplitter by Aeihu</Description>
-        <Website>https://www.speedrun.com/unrailed</Website>
+        <Description>Auto Start, Split, Reset (By Aeihu and Yuki.kaco)</Description>
     </AutoSplitter>
     <AutoSplitter>
         <Games>
