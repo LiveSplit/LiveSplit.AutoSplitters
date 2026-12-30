@@ -2,6 +2,17 @@
 <AutoSplitters>
     <AutoSplitter>
         <Games>
+            <Game>Unending Aqua</Game>
+        </Games>
+        <URLs>
+            <URL>https://raw.githubusercontent.com/Intharth/Unending-Aqua-Autosplitter/main/UnendingAqua.asl</URL>
+        </URLs>
+        <Type>Script</Type>
+        <Description>Auto start, splitting and load removal by Intharth.</Description>
+        <Website>https://github.com/Intharth/Unending-Aqua-Autosplitter</Website>
+    </AutoSplitter>
+    <AutoSplitter>
+        <Games>
             <Game>Dragon Quest Monsters: The Withered World</Game>
         </Games>
         <URLs>
