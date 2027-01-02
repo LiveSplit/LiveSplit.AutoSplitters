@@ -11149,6 +11149,8 @@
         </Games>
         <URLs>
             <URL>https://raw.githubusercontent.com/deserteagle417/RE0-Autosplitter/main/re0hd.asl</URL>
+            <URL>https://raw.githubusercontent.com/deserteagle417/RE0-Autosplitter/refs/heads/main/RE0.Settings.xml</URL>
+            <URL>https://github.com/ero-qt/asl-help/raw/76750096863b03e7ebfdf748aef6d5d9464176a4/lib/asl-help</URL>
         </URLs>
         <Type>Script</Type>
         <Description>Door splits, item splits, and key event splits are available. Click Website for more information. (by deserteagle417)</Description>
